@@ -208,14 +208,7 @@ void inputData(char nama[], polaMakan data[], int *jumlah)
 
     if (cariTanggal(data, *jumlah, t) != -1)
     {
-        if (pilih == 1)
-        {
-            printf("Data hari ini sudah terisi. Gunakan menu Edit untuk mengubahnya.\n");
-        }
-        else
-        {
-            printf("Data tanggal ini sudah terisi. Gunakan menu Edit untuk mengubahnya.\n");
-        }
+        printf("Data tanggal ini sudah terisi. Gunakan menu Edit untuk mengubahnya.\n");
         return;
     }
 
