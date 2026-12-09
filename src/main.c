@@ -3,7 +3,7 @@
 #include <string.h>
 #include <stdbool.h>
 
-#define FILE_DATA "C:\\Users\\TIM\\Documents\\tugas_akhir_apo\\data\\contoh-data"
+#define FILE_DATA "C:\\Users\\TIM\\Documents\\tugas_akhir_alpro_c\\data\\contoh-data"
 
 typedef struct
 {
