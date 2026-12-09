@@ -81,16 +81,40 @@ Menyimpan akumulasi jumlah hari dan total pemenuhan masing-masing komponen gizi 
 
 ## 4. Gambaran Kode (Non-Final)
 ```c
-struct Peminjaman {
-    char namaPeminjam[50], namaBarang[50], kategori[30];
-    double nilaiAset;
-    int lamaPinjam, batasHari, telat;
-    char statusRisiko[20];
-};
+int muatData(char nama[], polaMakan data[])
+{
+    FILE *file = fopen(FILE_DATA, "r");
 
-int hitungHariTelat(int lamaPinjam, int batasHari);
-void tambahPeminjaman(struct Peminjaman daftarPinjam[], int *jumlahData);
-void urutkanPrioritasPenagihan(struct Peminjaman daftarPinjam[], int jumlahData);
+    // ini nama, emang disini
+    if (file == NULL || fgets(nama, 50, file) == NULL)
+    {
+        if (file != NULL)
+            fclose(file);
+
+        printf("Masukan nama anda: ");
+        scanf(" %49[^\n]", nama);
+        simpanData(nama, data, 0);
+        return 0;
+    }
+
+    nama[strcspn(nama, "\n")] = '\0';
+
+    int jumlah = 0, k, p, s, v;
+    while (jumlah < 100 &&
+           fscanf(file, "%d/%d/%d %d %d %d %d",
+                  &data[jumlah].tgl.hari, &data[jumlah].tgl.bulan, &data[jumlah].tgl.tahun,
+                  &k, &p, &s, &v) == 7)
+    {
+        data[jumlah].karbohidrat = k;
+        data[jumlah].protein = p;
+        data[jumlah].serat = s;
+        data[jumlah].vitamin = v;
+        jumlah++;
+    }
+
+    fclose(file);
+    return jumlah;
+}
 ```
 
 ## 5. Kendala Perancangan dan Upaya Perbaikan
