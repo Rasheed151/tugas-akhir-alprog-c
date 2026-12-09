@@ -351,10 +351,6 @@ void detailPerMinggu(char nama[], polaMakan data[], int jumlah)
     printf(sehat ? "%s sudah makan sehat\n" : "%s belum makan sehat\n", nama);
 }
 
-
-
-
-
 int main()
 {
     char nama[50];

@@ -48,13 +48,12 @@ Program **Monitoring Pola Makan Mingguan** dikompilasi dan diuji pada lingkungan
 ## Lingkungan Pengujian, Proses Kompilasi, dan Panduan Penggunaan
 
 ### 2. Alur Penggunaan Program
-Saat pertama kali dijalankan, program otomatis memuat 5 data barang awal (`Beras_Premium`, `Mie_Instant`, `Sabun_Mandi`, `Pasta_Gigi`, dan `Minyak_Goreng`) lalu menampilkan daftar menu utama (`=== KOSSTOCK (5 Barang) ===`):
-1. Melihat Daftar Stok (`Pilih: 1`): Menampilkan seluruh rincian barang (ID, nama, jumlah stok, batas minimal) beserta status ketersediaannya (Menipiss atau Aman).
-2. Menambahkan Barang Baru (`Pilih: 2`): Memasukkan data barang baru ke sistem dengan mengisi ID unik 2 digit (10–99), nama barang tanpa spasi (menggunakan _), jumlah stok awal (>= 0), dan batas stok minimal (>= 0).
-3. Memperbarui Jumlah Stok (`Pilih: 3`): Memilih ID barang yang ingin diubah, lalu memasukkan angka penambahan (contoh: 5) atau pengurangan (contoh: -2) selama stok akhir tidak bernilai minus.
-4. Mengurutkan Data Stok (`Pilih: 4`): Menyusun ulang seluruh daftar barang dari jumlah stok paling sedikit ke paling banyak (ascending) menggunakan algoritma Bubble Sort.
-5. Mencari Barang Berdasarkan ID (`Pilih: 5`): Mengetikkan nomor ID barang untuk melacak informasi detail beserta status ketersediaannya menggunakan metode Linear Search.
-6. Mengakhiri Program (`Pilih: 6`): Keluar dari perulangan menu dan menutup aplikasi KOSSTOCK.
+Saat pertama kali dijalankan, program otomatis membaca file `data/contoh-data` untuk memuat nama user dan data riwayat pola makan yang sudah ada (jika file masih kosong karena user baru, program otomatis meminta user memasukkan namanya terlebih dahulu), lalu menampilkan sapaan serta daftar menu utama (`Halo <Nama>! Apa yang kamu butuhkan?`):
+1. Input data monitoring (`Pilih: 1`): Memasukkan catatan pola makan harian dengan memilih input otomatis untuk tanggal hari ini (`1`) atau memasukkan tanggal lain secara manual dalam format `DD/MM/YYYY` (`2`), lalu menjawab 4 pertanyaan gizi (`1` untuk Iya, `0` untuk Tidak) sebelum otomatis tersimpan ke file.
+2. Edit data monitoring (`Pilih: 2`): Memasukkan tanggal catatan yang ingin diubah (`DD/MM/YYYY`). Jika tanggalnya ditemukan, program menampilkan data lama lalu meminta input baru untuk keempat komponen gizi (karbohidrat, protein, serat, vitamin) dan menyimpannya kembali ke file.
+3. Tampilkan data per minggu (`Pilih: 3`): Menampilkan rekap evaluasi pola makan yang dikelompokkan otomatis per 7 hari dari tanggal paling awal hingga terbaru, lengkap dengan info jika data minggunya belum penuh (`< 7/7 hari`) atau status sudah/belum makan sehat jika sudah lengkap.
+4. Detail data per minggu (`Pilih: 4`): Memasukkan tanggal pada hari pertama (`DD/MM/YYYY`) untuk melihat rincian catatan pola makan selama 7 hari berturut-turut ke depan, total hari terisi, perolehan masing-masing gizi, serta status makan sehatnya.
+5. Keluar (`Pilih: 5`): Menghentikan perulangan menu utama dan menutup program monitoring pola makan.
 ---
 
 ## Tautan Dokumen Repositori
