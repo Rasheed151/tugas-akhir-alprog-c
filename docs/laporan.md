@@ -1,4 +1,4 @@
-# Laporan Akhir Proyek: Sistem Manajemen Risiko Peminjaman Inventaris UKM
+# Laporan Akhir Proyek: Sistem monitoring pola makan
 
 * **Nama:** Muhammad Rasheed Muhyiddien
 * **Program Studi:** Mekatronika dan Kecerdasan Buatan

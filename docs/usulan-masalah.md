@@ -1,4 +1,4 @@
-## Judul : Progam Monitoring Bahan Pokok Anak Kost
+## Judul : Progam Monitoring pola makan
 
 ## **A. Ringkasan Masalah**
 Sering terjadi pada anak kost, khususnya yang baru pertama kali merantau dan tinggal sediri yang dimana mereka biasanya masih belum terbiasa memiliki pola makan yang bagus. tanpa adanya monitoring, biasanya kita baru sadar ketika badan mulai terasa kurang fit. 
