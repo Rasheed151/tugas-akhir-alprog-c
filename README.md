@@ -67,7 +67,7 @@ Saat pertama kali dijalankan, program otomatis membaca file `data/contoh-data` u
 
 ## Video Presentasi
 
-+ Link Vidio penjelasan (Max.3 menit ) : [Youtube penjelsan]([https://youtu.be/hSH4oLGHqhY?si=vX9nFGIlJE6HlylD](https://youtu.be/dV1LUBGkFuM))
+* Tautan Video Demo: [Tonton Video Presentasi](https://www.youtube.com/watch?v=dV1LUBGkFuM)
 
 ---
 
